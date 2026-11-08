@@ -105,7 +105,7 @@ ip dhcp Excluded-add 10.92.100.1 10.92.100.100
 ip dhcp pool MGMTDATA
    network 10.92.1.0 255.255.255.0
    default-router 10.92.1.4
-   domain-name MGMTDATA.COM
+   domain-name DATA-FONZY.COM
    dns-server 10.92.1.10
 ip dhcp pool WIFIDATA
    network 10.92.10.0 255.255.255.0
@@ -133,9 +133,9 @@ vlan 10
 vlan 50
    name IPCameraVLAN
 vlan 69
-   name vlanNIrobert
+   name siraHAHA
 vlan 70
-    name EXTRAVLAN
+    name vivamax
 vlan 71
     name HRD-POLICY
 vlan 100
@@ -172,10 +172,10 @@ config t
 ip routing
 ip dhcp pool CAMERA6
 host 10.92.50.6 255.255.255.0
-client-identifier 001a.xxxx.yyyy
+client-identifier 001a.0709.bd03
 ip dhcp pool CAMERA8
 host 10.92.50.8 255.255.255.0
-client-identifier 001a.xxxx.yyyy 
+client-identifier 001a.070b.4716 
 end
 show ip dhcp binding
 
@@ -246,18 +246,18 @@ ephone-dn 7
 ephone-dn 8
   number 9288
  ephone-dn 9
-   number 9299
+   number 9267
 ephone-dn 10
- number 9298
+ number 9264
 Ephone 1
-  Mac-address cafe.face.baba
+  Mac-address ccd8.c1fb.1103
   type 8945
-  button 1:8 2:7 3:6 4:5
+  button 1:1 2:3 3:6 4:9
   restart
 Ephone 2
-  Mac-address fafa.caca.baba
+  Mac-address ccd8.c1fb.16f3
   type 8945
-  button 1:4 2:3 3:2 4:1
+  button 1:1 2:3 3:2 4:10
   restart  
 end
 
@@ -288,10 +288,10 @@ configure terminal
  destination-pattern 11..
  session target ipv4:10.11.100.8
  codec g711ULAW
-  !dial-peer voice 12 Voip
-  !destination-pattern 12..
-  !session target ipv4:10.12.100.8
-  !codec g711ULAW
+  dial-peer voice 12 Voip
+  destination-pattern 12..
+  session target ipv4:10.12.100.8
+  codec g711ULAW
 dial-peer voice 21 Voip
  destination-pattern 21..
  session target ipv4:10.21.100.8
@@ -353,9 +353,9 @@ dial-peer voice 91 Voip
  session target ipv4:10.91.100.8
  codec g711ULAW
 dial-peer voice 92 Voip
- destination-pattern 92..
- session target ipv4:10.92.100.8
- codec g711ULAW
+ !destination-pattern 92..
+ !session target ipv4:10.92.100.8
+ !codec g711ULAW
 
 TASK3***TASK3***TASK3***
 TASK3***TASK3***TASK3***
